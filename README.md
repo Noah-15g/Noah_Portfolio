@@ -1,22 +1,35 @@
-# Portfolio
-Data Science &amp; Machine Learning Portfolio
+# Noah Gallagher — Portfolio
 
-About Me: 
-Recent Virginia Tech Grad with 3+ years experience coding advanced data analytics solutions. Experience in state of the art machine learning and explainable AI techniques in python. Proficient in ETL, MySQL, and AWS. Looking for a job as a Data analyst engineer, machine learning/AI engineer, or related position. Given the opportunity, I am confident I will apply my proven machine learning skillset to creating value for your company. Below are three projects showcasing some of my machine learning algorithms put towards real life solutions.
+Lead Control Systems Engineer on hyperscale data centers, working across PLC, SCADA, and OT networking. This repo collects projects outside my day job: data center networking labs and machine learning work from my chemical engineering degree at Virginia Tech.
 
-# [Steel Strength Regression and Feature Importance](https://github.com/Noah-15g/Noah_Portfolio/blob/44e07f31ec2006bbf57a039a8002aa829f15d4e0/Steel_Strength_Regression%20(1).ipynb)
-* Random Forest Regression model with feature importance analysis
-* Individual Conditional Expectation plots and Partial Dependence Plots 
-* Shapley Value plots
- 
-# [Concrete Crack Recognition, Neural Network](https://github.com/Noah-15g/Noah_Portfolio/blob/f4c8659f07d1c9df83feb928838960c57ef1075a/Infrastructure_Midterm%20(1).ipynb)
-* Dataset of 20,000 .jpg images of concrete with even class split between concrete with cracks vs no cracks
-* Convolutional Neural Network, random forest classifier, k nearest neighbors models
+**Focus areas:** EVPN-VXLAN data center fabrics · OT networking · Ignition SCADA (Gold certified) · Python and machine learning
 
-# [Separate Circles](https://github.com/Noah-15g/Noah_Portfolio/blob/e8e6d42402d052dbea9a5375d03dfac2e9ea723f/Separate_Circles.ipynb)
-* Support Vector Classifier model, utilizing Radial Basis Function Kernel Machine
-* Bayesian Optimization for optimizing hyperparameters
+---
 
-Contact Info: 
-email: noahgallagher985@gmail.com
-phone: (571) 342-7628
+## Projects
+
+### EVPN-VXLAN Data Center Fabric Lab *(in progress)*
+A virtual leaf-spine fabric built on a Dell PowerEdge server with libvirt/QEMU and Juniper vJunos. It's the hands-on side of my JNCIP-DC study: an EVPN-VXLAN overlay on a routed underlay, configured and tested end to end.
+
+**Next phase:** simulated BACnet and Modbus field devices sending telemetry across the fabric, connecting data center networking to the OT systems I work on.
+
+**Tools:** Junos, EVPN, VXLAN, BGP, libvirt/QEMU, Linux
+
+### Explainable ML: Steel Strength Regression
+Predicts steel strength with random forest regression, then explains the model with feature importance, ICE and partial dependence plots, and Shapley values. The goal is a model whose predictions an engineer can check and trust, not just score.
+
+**Tools:** Python, scikit-learn, SHAP · [Notebook](Steel_Strength_Regression.ipynb)
+
+### Concrete Crack Recognition
+Classifies 20,000 concrete surface images (half cracked, half uncracked), comparing a convolutional neural network against random forest and k-nearest neighbors baselines.
+
+**Tools:** Python, CNN, scikit-learn · [Notebook](Concrete_Crack_Recognition.ipynb)
+
+---
+
+## Background
+- B.S. Chemical Engineering, Virginia Tech (Cum Laude). ML coursework includes Machine Learning in Chemical Sciences & Engineering (inaugural offering) and a special study in Explainable AI.
+- Certifications: Ignition Gold, JNCIS-ENT, Engineer in Training (EIT); JNCIP-DC in progress.
+
+## Contact
+[LinkedIn](https://linkedin.com/in/ng-f) · noahgallagher985@gmail.com
